@@ -1,0 +1,82 @@
+
+
+*{
+    margin: 0px;
+    
+     background-repeat: no-repeat;
+     padding:5px;
+    border-radius: 0px;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 196, 209);
+    
+    align-items: center;
+   
+}
+
+.right{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    font-size: 25px;
+    
+}
+.right a{
+    align-items: center;
+    text-decoration:none ;
+    padding: 10px 10px;
+    display: flex;
+}
+
+
+.najmul{
+    
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+     background-image: url(../bg-image.avif);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: beige;
+    font-size: 20px;
+
+}
+
+.hero{
+    text-align: center;
+    height: 100%;
+
+}
+.button:hover{
+    color: cyan;
+    background-color:grey;
+    font-size: 15px;
+    padding: 5px 20px;
+    cursor: pointer;
+    
+    
+}
+.banner{
+    display:flex;
+}
+
+.banner-pic{
+    
+    width: 100%;
+}
+
+
+
+.banner-pic{
+    width: 100             %;
+    
+}
+.banner{
+    width: 100%;
+}
